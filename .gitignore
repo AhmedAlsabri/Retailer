@@ -4,3 +4,7 @@ build/
 .idea/
 .vscode/
 ios/Pods/
+firebase-debug.log
+*.log
+.env
+firebase-config.json
