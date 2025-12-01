@@ -1,0 +1,584 @@
+[debug] [2025-03-22T02:00:40.758Z] ----------------------------------------------------------------------
+[debug] [2025-03-22T02:00:40.763Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Yasser\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-03-22T02:00:40.763Z] CLI Version:   13.35.1
+[debug] [2025-03-22T02:00:40.763Z] Platform:      win32
+[debug] [2025-03-22T02:00:40.764Z] Node Version:  v22.14.0
+[debug] [2025-03-22T02:00:40.764Z] Time:          Sat Mar 22 2025 05:00:40 GMT+0300 (Arabian Standard Time)
+[debug] [2025-03-22T02:00:40.764Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-22T02:00:40.773Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-22T02:00:40.773Z] > authorizing via signed-in user (abunasseralotaini@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Yasser\IdeaProjects\Retailer
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-03-22T02:01:14.922Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:01:14.923Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:01:14.924Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-03-22T02:01:16.009Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-03-22T02:01:16.009Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  Using project retailer-882d5 (retailer) 
+[info] 
+=== Dataconnect Setup
+[debug] [2025-03-22T02:01:18.565Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:01:18.565Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:01:18.565Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo [none]
+[debug] [2025-03-22T02:01:22.041Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo 200
+[debug] [2025-03-22T02:01:22.041Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo {"name":"projects/retailer-882d5/billingInfo","projectId":"retailer-882d5","billingAccountName":"","billingEnabled":false}
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2025-03-22T02:01:22.042Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:01:22.042Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:01:22.042Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/sqladmin.googleapis.com [none]
+[debug] [2025-03-22T02:01:22.042Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/sqladmin.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:01:23.783Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/sqladmin.googleapis.com 200
+[debug] [2025-03-22T02:01:23.783Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/sqladmin.googleapis.com [omitted]
+[info] +  dataconnect: required API sqladmin.googleapis.com is enabled 
+[info] i  dataconnect\dataconnect.yaml is unchanged 
+[info] i  dataconnect\schema\schema.gql is unchanged 
+[info] +  Wrote dataconnect\connector\connector.yaml 
+[info] i  dataconnect\connector\queries.gql is unchanged 
+[info] i  dataconnect\connector\mutations.gql is unchanged 
+[info] +  Detected FLUTTER app in directory C:\Users\Yasser\IdeaProjects\Retailer 
+[info] i  Wrote new config to C:\Users\Yasser\IdeaProjects\Retailer\dataconnect\connector/connector.yaml 
+[debug] [2025-03-22T02:03:04.429Z] defaultcredentials: writing to file C:\Users\Yasser\AppData\Roaming\firebase\abunasseralotaini_gmail_com_application_default_credentials.json
+[debug] [2025-03-22T02:03:04.432Z] Setting GAC to C:\Users\Yasser\AppData\Roaming\firebase\abunasseralotaini_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"dataconnect"},"message":"Setting GAC to C:\\Users\\Yasser\\AppData\\Roaming\\firebase\\abunasseralotaini_gmail_com_application_default_credentials.json"}}
+[info] I0322 05:03:04.701341   20136 codegen.go:82] [connector "default" dartSdk] Generating sources into "C:\\Users\\Yasser\\IdeaProjects\\Retailer\\dataconnect-generated\\dart\\default_connector"
+I0322 05:03:04.703464   20136 dartgen.go:651] Started Dart code generation for connector default
+I0322 05:03:04.740056   20136 generate.go:40] Generated all sources. Writing them to disk...
+I0322 05:03:04.742766   20136 collector.go:107] connector "default" dartSdk wrote into "C:\\Users\\Yasser\\IdeaProjects\\Retailer\\dataconnect-generated\\dart\\default_connector"
+Generated sources: default.dart [579B] README.md [837B] 
+
+[info] i  Generated SDK code for default 
+[info] +  If you'd like to add more generated SDKs to your app your later, run firebase init dataconnect:sdk again 
+[info] i  If you'd like to provision a CloudSQL Postgres instance on the Firebase Data Connect no-cost trial:
+1. Please upgrade to the pay-as-you-go (Blaze) billing plan. Visit the following page:
+     https://console.firebase.google.com/project/retailer-882d5/usage/details
+2. Run firebase init dataconnect again to configure the Cloud SQL instance.
+3. Run firebase deploy --only dataconnect to deploy your Data Connect service. 
+[info] 
+=== Firestore Setup
+[debug] [2025-03-22T02:03:04.752Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:04.752Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:04.753Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/firestore.googleapis.com [none]
+[debug] [2025-03-22T02:03:04.753Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/firestore.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:03:05.675Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/firestore.googleapis.com 200
+[debug] [2025-03-22T02:03:05.675Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/firestore.googleapis.com [omitted]
+[debug] [2025-03-22T02:03:05.676Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:05.676Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:05.676Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default) [none]
+[debug] [2025-03-22T02:03:07.108Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default) 200
+[debug] [2025-03-22T02:03:07.108Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default) {"name":"projects/retailer-882d5/databases/(default)","uid":"913fc1ff-ba3a-438e-80cb-5176b1306274","createTime":"2025-03-22T01:57:42.238174Z","updateTime":"2025-03-22T01:57:42.238174Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2025-03-22T01:57:42.238174Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"etag":"IPzD4arMnIwDMN6nrpLLnIwD"}
+[debug] [2025-03-22T02:03:07.108Z] database_type: FIRESTORE_NATIVE
+[debug] [2025-03-22T02:03:07.108Z] database_type: FIRESTORE_NATIVE
+[debug] [2025-03-22T02:03:07.109Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-22T02:03:07.109Z] > authorizing via signed-in user (abunasseralotaini@gmail.com)
+[debug] [2025-03-22T02:03:07.109Z] [iam] checking project retailer-882d5 for permissions ["firebase.projects.get"]
+[debug] [2025-03-22T02:03:07.110Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:07.110Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:07.110Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions [none]
+[debug] [2025-03-22T02:03:07.110Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:03:07.110Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T02:03:07.922Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions 200
+[debug] [2025-03-22T02:03:07.922Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-03-22T02:03:20.146Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:20.146Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:20.147Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/releases pageSize=10&pageToken=
+[debug] [2025-03-22T02:03:21.648Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/releases 200
+[debug] [2025-03-22T02:03:21.648Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/releases {"releases":[{"name":"projects/retailer-882d5/releases/cloud.firestore","rulesetName":"projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb","createTime":"2025-03-22T01:57:48.158554Z","updateTime":"2025-03-22T01:57:48.158554Z"}]}
+[debug] [2025-03-22T02:03:21.649Z] Found ruleset: projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb
+[debug] [2025-03-22T02:03:21.649Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:21.649Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:21.649Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb [none]
+[debug] [2025-03-22T02:03:22.468Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb 200
+[debug] [2025-03-22T02:03:22.468Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb [omitted]
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-03-22T02:03:29.536Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:29.536Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:29.536Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:29.536Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:29.537Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-03-22T02:03:29.539Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-03-22T02:03:30.867Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2025-03-22T02:03:30.867Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/indexes {}
+[debug] [2025-03-22T02:03:31.274Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2025-03-22T02:03:31.274Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/retailer-882d5/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[info] 
+=== Genkit Setup
+[debug] [2025-03-22T02:03:50.306Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-22T02:03:50.306Z] > authorizing via signed-in user (abunasseralotaini@gmail.com)
+[debug] [2025-03-22T02:03:50.307Z] [iam] checking project retailer-882d5 for permissions ["firebase.projects.get"]
+[debug] [2025-03-22T02:03:50.307Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:50.307Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:50.307Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions [none]
+[debug] [2025-03-22T02:03:50.307Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:03:50.307Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T02:03:51.465Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions 200
+[debug] [2025-03-22T02:03:51.465Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T02:03:51.465Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:51.465Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:51.466Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:51.466Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:51.466Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-03-22T02:03:51.466Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:03:51.468Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-03-22T02:03:51.468Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:03:52.780Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com 200
+[debug] [2025-03-22T02:03:52.780Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-03-22T02:03:52.781Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:52.781Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:03:52.781Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com:enable [none]
+[debug] [2025-03-22T02:03:52.781Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com:enable x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:03:52.784Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com 200
+[debug] [2025-03-22T02:03:52.784Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2025-03-22T02:03:53.495Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com:enable 200
+[debug] [2025-03-22T02:03:53.495Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com:enable [omitted]
+[debug] [2025-03-22T02:04:03.510Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:04:03.511Z] Checked if tokens are valid: true, expires at: 1742610702629
+[debug] [2025-03-22T02:04:03.511Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-03-22T02:04:03.511Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:04:04.965Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com 200
+[debug] [2025-03-22T02:04:04.965Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [omitted]
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] +  Wrote functions/package.json 
+[info] +  Wrote functions/.eslintrc.js 
+[info] +  Wrote functions/tsconfig.json 
+[info] +  Wrote functions/tsconfig.dev.json 
+[info] +  Wrote functions/src/index.ts 
+[info] +  Wrote functions/.gitignore 
+[info] 
+[info] i  genkit: Installing Genkit CLI version 1.3.0
+ 
+[info] i  genkit: Installing NPM packages for genkit 
+[info] +  genkit: Successfully installed NPM packages 
+[info] i  genkit: Updating tsconfig.json 
+[info] +  genkit: Successfully updated tsconfig.json 
+[info] i  genkit: Updating package.json 
+[info] +  genkit: Successfully updated package.json 
+[info] i  genkit: Generating sample file 
+[info] +  genkit: Successfully generated sample file (src/genkit-sample.ts) 
+[info] 
+Login to Google Cloud using:
+[info]     gcloud auth application-default login --project undefined
+
+[info] Then start the Genkit developer experience by running:
+[info]     cd functions && npm run genkit:start
+[info] 
+=== Functions Setup
+[debug] [2025-03-22T02:19:11.300Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-22T02:19:11.300Z] > authorizing via signed-in user (abunasseralotaini@gmail.com)
+[debug] [2025-03-22T02:19:11.300Z] [iam] checking project retailer-882d5 for permissions ["firebase.projects.get"]
+[debug] [2025-03-22T02:19:11.301Z] Checked if tokens are valid: false, expires at: 1742610702629
+[debug] [2025-03-22T02:19:11.301Z] Checked if tokens are valid: false, expires at: 1742610702629
+[debug] [2025-03-22T02:19:11.301Z] > refreshing access token with scopes: []
+[debug] [2025-03-22T02:19:11.303Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-03-22T02:19:11.303Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-03-22T02:19:12.051Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-03-22T02:19:12.052Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-03-22T02:19:12.064Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions [none]
+[debug] [2025-03-22T02:19:12.064Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:19:12.064Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T02:19:12.973Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions 200
+[debug] [2025-03-22T02:19:12.973Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T02:19:12.973Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:19:12.974Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:19:12.974Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:19:12.974Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:19:12.974Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-03-22T02:19:12.974Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:19:12.976Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-03-22T02:19:12.976Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:19:14.509Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com 200
+[debug] [2025-03-22T02:19:14.509Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2025-03-22T02:19:14.612Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com 200
+[debug] [2025-03-22T02:19:14.613Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [omitted]
+[info] 
+Detected existing codebase(s): default
+
+[info] 
+Overwriting codebase default...
+
+[info] +  Wrote functions/package.json 
+[info] +  Wrote functions/index.js 
+[info] +  Wrote functions/.eslintrc.js 
+[info] +  Wrote functions/.gitignore 
+[info] 
+=== Apphosting Setup
+[debug] [2025-03-22T02:21:12.623Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:21:12.623Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:21:12.623Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo [none]
+[debug] [2025-03-22T02:21:14.218Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo 200
+[debug] [2025-03-22T02:21:14.218Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo {"name":"projects/retailer-882d5/billingInfo","projectId":"retailer-882d5","billingAccountName":"","billingEnabled":false}
+[info] i  Writing default settings to apphosting.yaml... 
+[info] +  Wrote apphosting.yaml 
+[info] +  Create a new App Hosting backend with `firebase apphosting:backends:create` 
+[info] 
+=== Hosting Setup
+[debug] [2025-03-22T02:21:14.222Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:21:14.222Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:21:14.222Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/retailer-882d5 [none]
+[debug] [2025-03-22T02:21:15.039Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/retailer-882d5 200
+[debug] [2025-03-22T02:21:15.039Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/retailer-882d5 {"projectId":"retailer-882d5","projectNumber":"81007851305","displayName":"retailer","name":"projects/retailer-882d5","resources":{"hostingSite":"retailer-882d5"},"state":"ACTIVE","etag":"1_7c0b2960-514d-4e20-84bc-27e448455505"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[debug] [2025-03-22T02:21:54.080Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/releases.json [none]
+[debug] [2025-03-22T02:21:54.873Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/releases.json 200
+[debug] [2025-03-22T02:21:54.873Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/releases.json {"current":{"version":"11.5.0","browserURL":"https://www.gstatic.com/firebasejs/11.5.0/firebase.js","packageURL":"https://www.gstatic.com/firebasejs/11.5.0/firebase.tgz"},"live":{"version":"11.5","browserURL":"https://www.gstatic.com/firebasejs/live/11.5/firebase.js","packageURL":"https://www.gstatic.com/firebasejs/live/11.5/firebase.tgz"},"components":{"analytics":"https://www.gstatic.com/firebasejs/11.5.0/firebase-analytics.js","app":"https://www.gstatic.com/firebasejs/11.5.0/firebase-app.js","app-check":"https://www.gstatic.com/firebasejs/11.5.0/firebase-app-check.js","auth":"https://www.gstatic.com/firebasejs/11.5.0/firebase-auth.js","auth/cordova":"https://www.gstatic.com/firebasejs/11.5.0/firebase-auth/cordova.js","auth/web-extension":"https://www.gstatic.com/firebasejs/11.5.0/firebase-auth/web-extension.js","functions":"https://www.gstatic.com/firebasejs/11.5.0/firebase-functions.js","firestore":"https://www.gstatic.com/firebasejs/11.5.0/firebase-firestore.js","firestore/lite":"https://www.gstatic.com/firebasejs/11.5.0/firebase-firestore/lite.js","installations":"https://www.gstatic.com/firebasejs/11.5.0/firebase-installations.js","storage":"https://www.gstatic.com/firebasejs/11.5.0/firebase-storage.js","performance":"https://www.gstatic.com/firebasejs/11.5.0/firebase-performance.js","remote-config":"https://www.gstatic.com/firebasejs/11.5.0/firebase-remote-config.js","messaging":"https://www.gstatic.com/firebasejs/11.5.0/firebase-messaging.js","messaging/sw":"https://www.gstatic.com/firebasejs/11.5.0/firebase-messaging/sw.js","database":"https://www.gstatic.com/firebasejs/11.5.0/firebase-database.js","vertexai":"https://www.gstatic.com/firebasejs/11.5.0/firebase-vertexai.js","data-connect":"https://www.gstatic.com/firebasejs/11.5.0/firebase-data-connect.js","firestore.memory":"https://www.gstatic.com/firebasejs/11.5.0/firebase-firestore.memory.js"}}
+[info] +  Wrote public/index.html 
+[info] 
+[info] i  Didn't detect a .git folder. Assuming C:\Users\Yasser\IdeaProjects\Retailer is the project root. 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=219852443&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2025-03-22T02:24:08.207Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2025-03-22T02:24:08.208Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2025-03-22T02:24:08.918Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2025-03-22T02:24:08.918Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2025-03-22T02:24:08.925Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2025-03-22T02:24:09.840Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2025-03-22T02:24:09.840Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"Kass47","id":126127657,"node_id":"U_kgDOB4SOKQ","avatar_url":"https://avatars.githubusercontent.com/u/126127657?v=4","gravatar_id":"","url":"https://api.github.com/users/Kass47","html_url":"https://github.com/Kass47","followers_url":"https://api.github.com/users/Kass47/followers","following_url":"https://api.github.com/users/Kass47/following{/other_user}","gists_url":"https://api.github.com/users/Kass47/gists{/gist_id}","starred_url":"https://api.github.com/users/Kass47/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/Kass47/subscriptions","organizations_url":"https://api.github.com/users/Kass47/orgs","repos_url":"https://api.github.com/users/Kass47/repos","events_url":"https://api.github.com/users/Kass47/events{/privacy}","received_events_url":"https://api.github.com/users/Kass47/received_events","type":"User","user_view_type":"private","site_admin":false,"name":null,"company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":null,"twitter_username":null,"notification_email":null,"public_repos":0,"public_gists":0,"followers":0,"following":0,"created_at":"2023-02-23T01:31:23Z","updated_at":"2023-04-26T05:53:20Z","private_gists":0,"total_private_repos":0,"owned_private_repos":0,"disk_usage":0,"collaborators":0,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as Kass47 
+[info] 
+[debug] [2025-03-22T02:25:37.198Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2025-03-22T02:25:38.009Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2025-03-22T02:25:38.009Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2025-03-22T02:27:00.413Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2025-03-22T02:27:01.271Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2025-03-22T02:27:01.271Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2025-03-22T02:31:38.581Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2025-03-22T02:31:39.699Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2025-03-22T02:31:39.699Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2025-03-22T02:31:42.205Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2025-03-22T02:31:42.565Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2025-03-22T02:31:42.565Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2025-03-22T02:39:14.822Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2025-03-22T02:39:15.562Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2025-03-22T02:39:15.562Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2025-03-22T02:47:34.396Z] >>> [apiv2][query] GET https://api.github.com/repos/Kass47/actions/secrets/public-key type=owner
+[debug] [2025-03-22T02:47:35.324Z] <<< [apiv2][status] GET https://api.github.com/repos/Kass47/actions/secrets/public-key 404
+[debug] [2025-03-22T02:47:35.324Z] <<< [apiv2][body] GET https://api.github.com/repos/Kass47/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2025-03-22T02:47:56.156Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2025-03-22T02:47:57.140Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2025-03-22T02:47:57.140Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2025-03-22T02:48:00.952Z] >>> [apiv2][query] GET https://api.github.com/repos/c/actions/secrets/public-key type=owner
+[debug] [2025-03-22T02:48:01.233Z] <<< [apiv2][status] GET https://api.github.com/repos/c/actions/secrets/public-key 404
+[debug] [2025-03-22T02:48:01.233Z] <<< [apiv2][body] GET https://api.github.com/repos/c/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2025-03-22T02:55:29.757Z] ----------------------------------------------------------------------
+[debug] [2025-03-22T02:55:29.762Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Yasser\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-03-22T02:55:29.763Z] CLI Version:   13.35.1
+[debug] [2025-03-22T02:55:29.763Z] Platform:      win32
+[debug] [2025-03-22T02:55:29.763Z] Node Version:  v22.14.0
+[debug] [2025-03-22T02:55:29.764Z] Time:          Sat Mar 22 2025 05:55:29 GMT+0300 (Arabian Standard Time)
+[debug] [2025-03-22T02:55:29.764Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-03-22T02:55:29.772Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-22T02:55:29.773Z] > authorizing via signed-in user (abunasseralotaini@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Yasser\IdeaProjects\Retailer
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-03-22T02:56:49.989Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:56:49.989Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:56:49.991Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-03-22T02:56:51.027Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-03-22T02:56:51.027Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  Using project retailer-882d5 (retailer) 
+[info] 
+=== Dataconnect Setup
+[debug] [2025-03-22T02:56:53.494Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:56:53.494Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:56:53.494Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo [none]
+[debug] [2025-03-22T02:56:54.345Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo 200
+[debug] [2025-03-22T02:56:54.346Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/retailer-882d5/billingInfo {"name":"projects/retailer-882d5/billingInfo","projectId":"retailer-882d5","billingAccountName":"","billingEnabled":false}
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2025-03-22T02:56:54.347Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:56:54.347Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:56:54.347Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/sqladmin.googleapis.com [none]
+[debug] [2025-03-22T02:56:54.348Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/sqladmin.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:56:55.883Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/sqladmin.googleapis.com 200
+[debug] [2025-03-22T02:56:55.883Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/sqladmin.googleapis.com [omitted]
+[info] +  dataconnect: required API sqladmin.googleapis.com is enabled 
+[info] i  dataconnect\dataconnect.yaml is unchanged 
+[info] i  dataconnect\schema\schema.gql is unchanged 
+[info] +  Wrote dataconnect\connector\connector.yaml 
+[info] i  dataconnect\connector\queries.gql is unchanged 
+[info] i  dataconnect\connector\mutations.gql is unchanged 
+[info] +  Detected FLUTTER app in directory C:\Users\Yasser\IdeaProjects\Retailer 
+[info] i  Wrote new config to C:\Users\Yasser\IdeaProjects\Retailer\dataconnect\connector/connector.yaml 
+[debug] [2025-03-22T02:57:09.284Z] defaultcredentials: writing to file C:\Users\Yasser\AppData\Roaming\firebase\abunasseralotaini_gmail_com_application_default_credentials.json
+[debug] [2025-03-22T02:57:09.287Z] Setting GAC to C:\Users\Yasser\AppData\Roaming\firebase\abunasseralotaini_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"dataconnect"},"message":"Setting GAC to C:\\Users\\Yasser\\AppData\\Roaming\\firebase\\abunasseralotaini_gmail_com_application_default_credentials.json"}}
+[info] I0322 05:57:09.578170    9128 codegen.go:82] [connector "default" dartSdk] Generating sources into "C:\\Users\\Yasser\\IdeaProjects\\Retailer\\dataconnect-generated\\dart\\default_connector"
+I0322 05:57:09.580181    9128 dartgen.go:651] Started Dart code generation for connector default
+I0322 05:57:09.615386    9128 generate.go:40] Generated all sources. Writing them to disk...
+I0322 05:57:09.618395    9128 collector.go:107] connector "default" dartSdk wrote into "C:\\Users\\Yasser\\IdeaProjects\\Retailer\\dataconnect-generated\\dart\\default_connector"
+Generated sources: README.md [837B] default.dart [579B] 
+
+[info] i  Generated SDK code for default 
+[info] +  If you'd like to add more generated SDKs to your app your later, run firebase init dataconnect:sdk again 
+[info] i  If you'd like to provision a CloudSQL Postgres instance on the Firebase Data Connect no-cost trial:
+1. Please upgrade to the pay-as-you-go (Blaze) billing plan. Visit the following page:
+     https://console.firebase.google.com/project/retailer-882d5/usage/details
+2. Run firebase init dataconnect again to configure the Cloud SQL instance.
+3. Run firebase deploy --only dataconnect to deploy your Data Connect service. 
+[info] 
+=== Firestore Setup
+[debug] [2025-03-22T02:57:09.631Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:09.631Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:09.632Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/firestore.googleapis.com [none]
+[debug] [2025-03-22T02:57:09.632Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/firestore.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:57:10.955Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/firestore.googleapis.com 200
+[debug] [2025-03-22T02:57:10.956Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/firestore.googleapis.com [omitted]
+[debug] [2025-03-22T02:57:10.956Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:10.956Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:10.957Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default) [none]
+[debug] [2025-03-22T02:57:12.471Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default) 200
+[debug] [2025-03-22T02:57:12.471Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default) {"name":"projects/retailer-882d5/databases/(default)","uid":"913fc1ff-ba3a-438e-80cb-5176b1306274","createTime":"2025-03-22T01:57:42.238174Z","updateTime":"2025-03-22T01:57:42.238174Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2025-03-22T01:57:42.238174Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"etag":"INbWmrbYnIwDMJP4mODUnIwD"}
+[debug] [2025-03-22T02:57:12.471Z] database_type: FIRESTORE_NATIVE
+[debug] [2025-03-22T02:57:12.471Z] database_type: FIRESTORE_NATIVE
+[debug] [2025-03-22T02:57:12.471Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-22T02:57:12.472Z] > authorizing via signed-in user (abunasseralotaini@gmail.com)
+[debug] [2025-03-22T02:57:12.472Z] [iam] checking project retailer-882d5 for permissions ["firebase.projects.get"]
+[debug] [2025-03-22T02:57:12.472Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:12.472Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:12.472Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions [none]
+[debug] [2025-03-22T02:57:12.473Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:57:12.473Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T02:57:14.006Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions 200
+[debug] [2025-03-22T02:57:14.006Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-03-22T02:57:23.446Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:23.446Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:23.447Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/releases pageSize=10&pageToken=
+[debug] [2025-03-22T02:57:24.963Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/releases 200
+[debug] [2025-03-22T02:57:24.963Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/releases {"releases":[{"name":"projects/retailer-882d5/releases/cloud.firestore","rulesetName":"projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb","createTime":"2025-03-22T01:57:48.158554Z","updateTime":"2025-03-22T01:57:48.158554Z"}]}
+[debug] [2025-03-22T02:57:24.963Z] Found ruleset: projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb
+[debug] [2025-03-22T02:57:24.964Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:24.964Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:24.964Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb [none]
+[debug] [2025-03-22T02:57:25.782Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb 200
+[debug] [2025-03-22T02:57:25.782Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/retailer-882d5/rulesets/412a5e03-45c2-4614-a905-992757cc63cb [omitted]
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-03-22T02:57:29.025Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:29.026Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:29.026Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:29.026Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:29.026Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-03-22T02:57:29.029Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-03-22T02:57:30.394Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2025-03-22T02:57:30.394Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/retailer-882d5/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[debug] [2025-03-22T02:57:30.395Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2025-03-22T02:57:30.395Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/retailer-882d5/databases/(default)/collectionGroups/-/indexes {}
+[info] 
+=== Genkit Setup
+[debug] [2025-03-22T02:57:40.623Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-22T02:57:40.623Z] > authorizing via signed-in user (abunasseralotaini@gmail.com)
+[debug] [2025-03-22T02:57:40.623Z] [iam] checking project retailer-882d5 for permissions ["firebase.projects.get"]
+[debug] [2025-03-22T02:57:40.624Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:40.624Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:40.624Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions [none]
+[debug] [2025-03-22T02:57:40.624Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:57:40.624Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T02:57:41.860Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions 200
+[debug] [2025-03-22T02:57:41.860Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T02:57:41.860Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:41.861Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:41.861Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:41.861Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T02:57:41.861Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-03-22T02:57:41.861Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:57:41.863Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-03-22T02:57:41.863Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T02:57:42.782Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com 200
+[debug] [2025-03-22T02:57:42.783Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-03-22T02:57:43.294Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com 200
+[debug] [2025-03-22T02:57:43.294Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com [omitted]
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] +  Wrote functions/package.json 
+[info] +  Wrote functions/.eslintrc.js 
+[info] +  Wrote functions/tsconfig.json 
+[info] i  functions/tsconfig.dev.json is unchanged 
+[info] i  functions/src/index.ts is unchanged 
+[info] +  Wrote functions/.gitignore 
+[info] 
+[info] i  genkit: Installing Genkit CLI version 1.3.0
+ 
+[info] i  genkit: Installing NPM packages for genkit 
+[info] +  genkit: Successfully installed NPM packages 
+[info] i  genkit: Updating tsconfig.json 
+[info] +  genkit: Successfully updated tsconfig.json 
+[info] i  genkit: Updating package.json 
+[info] +  genkit: Successfully updated package.json 
+[info] i  genkit: Generating sample file 
+[info] +  genkit: Successfully generated sample file (src/genkit-sample.ts) 
+[info] 
+Login to Google Cloud using:
+[info]     gcloud auth application-default login --project undefined
+
+[info] Then start the Genkit developer experience by running:
+[info]     cd functions && npm run genkit:start
+[info] 
+=== Functions Setup
+[debug] [2025-03-22T03:02:28.648Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-03-22T03:02:28.649Z] > authorizing via signed-in user (abunasseralotaini@gmail.com)
+[debug] [2025-03-22T03:02:28.649Z] [iam] checking project retailer-882d5 for permissions ["firebase.projects.get"]
+[debug] [2025-03-22T03:02:28.649Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T03:02:28.649Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T03:02:28.649Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions [none]
+[debug] [2025-03-22T03:02:28.649Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T03:02:28.650Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T03:02:30.124Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions 200
+[debug] [2025-03-22T03:02:30.124Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/retailer-882d5:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-03-22T03:02:30.124Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T03:02:30.124Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T03:02:30.125Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T03:02:30.125Z] Checked if tokens are valid: true, expires at: 1742613551052
+[debug] [2025-03-22T03:02:30.125Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-03-22T03:02:30.125Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T03:02:30.127Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-03-22T03:02:30.127Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/retailer-882d5
+[debug] [2025-03-22T03:02:31.763Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com 200
+[debug] [2025-03-22T03:02:31.764Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2025-03-22T03:02:31.823Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com 200
+[debug] [2025-03-22T03:02:31.823Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/retailer-882d5/services/cloudfunctions.googleapis.com [omitted]
+[info] 
+Detected existing codebase(s): default
+
+[info] 
+Overwriting codebase default...
+
+[info] +  Wrote functions/requirements.txt 
+[info] +  Wrote functions/.gitignore 
+[info] +  Wrote functions/main.py 
+[debug] [2025-03-22T03:03:06.616Z] Running command with virtualenv: command="C:\Users\Yasser\IdeaProjects\Retailer\functions\venv\Scripts\activate.bat", args=["","&&","pip3","install","--upgrade","pip"]
+[debug] [2025-03-22T03:03:07.398Z] Error: spawn "C:\Users\Yasser\IdeaProjects\Retailer\functions\venv\Scripts\activate.bat" ENOENT
+    at notFoundError (C:\Users\Yasser\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\cross-spawn\lib\enoent.js:6:26)
+    at verifyENOENT (C:\Users\Yasser\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\cross-spawn\lib\enoent.js:40:16)
+    at cp.emit (C:\Users\Yasser\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\cross-spawn\lib\enoent.js:27:25)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+[error] 
+[error] Error: An unexpected error has occurred.

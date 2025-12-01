@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81007851305",
+    "project_id": "retailer-882d5",
+    "storage_bucket": "retailer-882d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81007851305:android:29c7c91666d8db3fd96938",
+        "android_client_info": {
+          "package_name": "com.example.retailer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1VB22hhJBZYw_rj6RnS9NrLDfS2ObCyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
